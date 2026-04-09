@@ -1,0 +1,3 @@
+# Project exclude paths
+/languages/hc/classes_gen/
+/languages/hc/generator/classes_gen/
